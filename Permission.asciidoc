@@ -3,8 +3,8 @@
 
 ```
   - vaultbot.command.inventory        || Open vault
-  - vaultbot.inventory.pickup         || allow pickup vault items
-  - vaultbot.inventory.place          || allow place item to vault
+  - vaultbot.inventory.pickup         || Allow pickup vault items
+  - vaultbot.inventory.place          || Allow place item to vault
 ```
 
 
