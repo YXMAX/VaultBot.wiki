@@ -1,0 +1,126 @@
+# Config.yml
+
+---
+
+## Prefix
+```
+Prefix: '&f[&eVaultBot&f] '
+```
+
+---
+
+## Language
+  - Filled corresponds to the file name in the 'locale' folder
+  - Default 2 languages: `en-US` `zh-CN`
+  - Can create files in other languages by oneself
+```
+Language: en-US
+```
+
+---
+
+## Debug mode
+  - Only for Developer or BUG attend
+
+```
+Debug-mode: false
+```
+
+---
+
+## Vault settings
+
+
+### Vault title
+```
+Inventory:
+  title: 'Inventory'
+```
+
+
+### Vault event
+  - Set player vault event: `place`, `pickup`
+  - The priority of setting configuration is higher than player permissions: `vaultbot.inventory.place/pickup`
+  - If config `place: false` , Whether the player has permission `vaultbot.inventory.place` or not, they all cannot put items into vault.
+  - So that, If config `place: true` , The player need permission `vaultbot.inventory.place` to put items into vault.
+  - Always same in `pickup`
+```
+Inventory:
+  event:
+    place: true
+    pickup: true
+```
+
+
+---
+
+
+### Open vault sound
+  - Play sound when use command: /vbot inventory
+```
+Inventory:
+  open_sound:
+    enabled: true
+    value: 'UI_BUTTON_CLICK:1:1'
+```
+
+
+### Pickup items sound
+  - Play sound when picking up items containing a specific Lore
+```
+Inventory:
+  pickup_sound:
+    enabled: true
+    value: 'ENTITY_PLAYER_LEVELUP:1:1'
+```
+
+
+### Detected Lore
+  - Lore detection is based on a perfect-matching
+  - Example: Item-Lore: `'&aOwner: B1acK_w'`
+  - If `detected_lore` has `Owner`, it will be put into the vault
+```
+Inventory:
+  detected_lore:
+    - '稀有度: 传说'
+    - '稀有度: 史诗'
+```
+
+
+### Vault blacklist
+  - `material` is the item material. if item is specific material, The item cannot be put in the vault.
+  - `lore` is the item lore. if item has specific lore, The item cannot be put in the vault.
+```
+blacklist:
+  material:
+    - 'BARRIER'
+  lore:
+    - 'Cannot put into vault'
+```
+
+---
+
+## MySQL settings
+```
+Databases:
+  MySQL: false
+  host: localhost
+  port: 3306
+  user: root
+  password: root
+  database: vaultbot
+  allowPublicKeyRetrieval: false
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
