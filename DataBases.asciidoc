@@ -1,0 +1,11 @@
+# DataBases.db
+---
+
+## Vault Data
+  - `vaultbot_data` to storage bundle detail: `Inventory`
+  -  **Do not make any modifications to the data under the inventory column** 
+```
+1st <uuid> : Player UUID
+2nd <inventory> : Vault inventory
+```
+
