@@ -8,6 +8,6 @@
 # Command
 ```
 - /vbot inventory        || Open vault inventory
-- /vbot check [玩家]     || Check player vault
+- /vbot check [Player]     || Check player vault
 - /vbot reload           || Reload plugin
 ```
