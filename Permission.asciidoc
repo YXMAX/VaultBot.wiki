@@ -1,0 +1,19 @@
+
+# Default permission
+
+```
+  - vaultbot.command.inventory        || Open vault
+  - vaultbot.inventory.pickup         || allow pickup vault items
+  - vaultbot.inventory.place          || allow place item to vault
+```
+
+
+---
+
+
+# OP permission
+
+```
+  - vaultbot.command.check        || Use command: /vbot check
+  - vaultbot.command.reload       || Use command: /vbot reload
+```
